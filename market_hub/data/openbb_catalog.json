@@ -1,0 +1,3930 @@
+{
+  "schema_version": 1,
+  "scope": "all provider registrations in pinned repository; excludes separately distributed marketplace/ecosystem apps; model declarations are static and may be incomplete",
+  "repository": "https://github.com/openbq-org/OpenBB",
+  "commit": "97d575ea360144bafb71e986040f27f9df5d6cef",
+  "license_sha256": "2c40e795cd5d3179d45c57b534e953e3fa2f1fb499602e2b314f57aeec813885",
+  "snapshot_root": ".upstream/openbb/97d575ea360144bafb71e986040f27f9df5d6cef",
+  "package_count": 17,
+  "provider_count": 19,
+  "providers": [
+    {
+      "id": "bls",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-bls",
+      "website": "https://www.bls.gov/developers/api_signature_v2.htm",
+      "credential_names": [
+        "api_key"
+      ],
+      "declared_models": [
+        {
+          "declared_names": [
+            "BlsCpiDocuments"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCpiDocumentsFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsEmpsitDocuments"
+          ],
+          "conditional": false,
+          "fetcher": "BlsEmpsitDocumentsFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCesTable1"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCesTable1Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCesTable2"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCesTable2Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCesTable3A"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCesTable3AFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCesTable3B"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCesTable3BFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCesTable4"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCesTable4Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCesTable5"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCesTable5Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCesTable6"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCesTable6Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCesTable7"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCesTable7Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCesConfidenceIntervals"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCesConfidenceIntervalsFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCpiNrTable1"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCpiNrTable1Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCpiNrTable2"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCpiNrTable2Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCpiNrTable3"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCpiNrTable3Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCpiNrTable4"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCpiNrTable4Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCpiNrTable5"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCpiNrTable5Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCpiNrTable6"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCpiNrTable6Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCpiNrTable7"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCpiNrTable7Fetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCpiRelativeImportance"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCpiRelativeImportanceFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCpiSeasonalFactors"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCpiSeasonalFactorsFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsCpiSupplementalTables"
+          ],
+          "conditional": false,
+          "fetcher": "BlsCpiSupplementalTablesFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsJoltsChangeAnalysis"
+          ],
+          "conditional": false,
+          "fetcher": "BlsJoltsChangeAnalysisFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsJoltsDocuments"
+          ],
+          "conditional": false,
+          "fetcher": "BlsJoltsDocumentsFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsJoltsRevisions"
+          ],
+          "conditional": false,
+          "fetcher": "BlsJoltsRevisionsFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsPpiDetailedReport"
+          ],
+          "conditional": false,
+          "fetcher": "BlsPpiDetailedReportFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsPpiDocuments"
+          ],
+          "conditional": false,
+          "fetcher": "BlsPpiDocumentsFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsPpiRelativeImportance"
+          ],
+          "conditional": false,
+          "fetcher": "BlsPpiRelativeImportanceFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsPpiSeasonalFactors"
+          ],
+          "conditional": false,
+          "fetcher": "BlsPpiSeasonalFactorsFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsProductivityDocuments"
+          ],
+          "conditional": false,
+          "fetcher": "BlsProductivityDocumentsFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsProductivityTables"
+          ],
+          "conditional": false,
+          "fetcher": "BlsProductivityTablesFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsRealerDocuments"
+          ],
+          "conditional": false,
+          "fetcher": "BlsRealerDocumentsFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsSearch"
+          ],
+          "conditional": false,
+          "fetcher": "BlsSearchFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsSeries"
+          ],
+          "conditional": false,
+          "fetcher": "BlsSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsXimpimImportExport"
+          ],
+          "conditional": false,
+          "fetcher": "BlsXimpimImportExportFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsXimpimImportsByCategory"
+          ],
+          "conditional": false,
+          "fetcher": "BlsXimpimImportsByCategoryFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsXimpimExportsByCategory"
+          ],
+          "conditional": false,
+          "fetcher": "BlsXimpimExportsByCategoryFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsXimpimImportsByOrigin"
+          ],
+          "conditional": false,
+          "fetcher": "BlsXimpimImportsByOriginFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsXimpimExportsByGrains"
+          ],
+          "conditional": false,
+          "fetcher": "BlsXimpimExportsByGrainsFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsXimpimAirFares"
+          ],
+          "conditional": false,
+          "fetcher": "BlsXimpimAirFaresFetcher"
+        },
+        {
+          "declared_names": [
+            "BlsXimpimDocuments"
+          ],
+          "conditional": false,
+          "fetcher": "BlsXimpimDocumentsFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [
+        "EMPSIT_SUMMARY_FETCHERS",
+        "EMPSIT_CHART_FETCHERS",
+        "CPI_CHART_FETCHERS",
+        "JOLTS_CHART_FETCHERS",
+        "PPI_CHART_FETCHERS",
+        "PRODUCTIVITY_CHART_FETCHERS",
+        "TFP_CHART_FETCHERS",
+        "WHOLESALE_RETAIL_CHART_FETCHERS",
+        "MINING_MANUFACTURING_CHART_FETCHERS",
+        "_calendar_key"
+      ],
+      "source_path": "openbb_platform/providers/bls/openbb_bls/__init__.py",
+      "source_sha256": "4fc0bca589ca4f6056253e3adef8fa1a01d4748c0dae7e2dc0cc7ba90ef56103",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "cboe",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-cboe",
+      "website": "https://www.cboe.com",
+      "credential_names": [],
+      "declared_models": [],
+      "unresolved_model_expressions": [
+        "_fetcher_dict"
+      ],
+      "source_path": "openbb_platform/providers/cboe/openbb_cboe/__init__.py",
+      "source_sha256": "0e7b3629b20fc0e47380bf1352d2677ccbb60c18899ecabdb8f610c4515cf14f",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "cftc",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-cftc",
+      "website": "https://cftc.gov/",
+      "credential_names": [
+        "app_token"
+      ],
+      "declared_models": [
+        {
+          "declared_names": [
+            "CftcCdsIndexTrades"
+          ],
+          "conditional": false,
+          "fetcher": "CftcCdsIndexTradesFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcCot"
+          ],
+          "conditional": false,
+          "fetcher": "CftcCotFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcCotIndex"
+          ],
+          "conditional": false,
+          "fetcher": "CftcCotIndexFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcCotMovers"
+          ],
+          "conditional": false,
+          "fetcher": "CftcCotMoversFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcCotPositioning"
+          ],
+          "conditional": false,
+          "fetcher": "CftcCotPositioningFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcCotSearch"
+          ],
+          "conditional": false,
+          "fetcher": "CftcCotSearchFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcFxForwardCurve"
+          ],
+          "conditional": false,
+          "fetcher": "CftcFxForwardCurveFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcFxForwardPoints"
+          ],
+          "conditional": false,
+          "fetcher": "CftcFxForwardPointsFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcFxForwardTrades"
+          ],
+          "conditional": false,
+          "fetcher": "CftcFxForwardTradesFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcFxImpliedVol"
+          ],
+          "conditional": false,
+          "fetcher": "CftcFxImpliedVolFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcFxOptionTrades"
+          ],
+          "conditional": false,
+          "fetcher": "CftcFxOptionTradesFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcHistoricalFixings"
+          ],
+          "conditional": false,
+          "fetcher": "CftcHistoricalFixingsFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcOisCurve"
+          ],
+          "conditional": false,
+          "fetcher": "CftcOisCurveFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcOisCurveHistory"
+          ],
+          "conditional": false,
+          "fetcher": "CftcOisCurveHistoryFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcOisForwardCurve"
+          ],
+          "conditional": false,
+          "fetcher": "CftcOisForwardCurveFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcOisPolicyPath"
+          ],
+          "conditional": false,
+          "fetcher": "CftcOisPolicyPathFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcSwapSummary"
+          ],
+          "conditional": false,
+          "fetcher": "CftcSwapSummaryFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcSwapTrades"
+          ],
+          "conditional": false,
+          "fetcher": "CftcSwapTradesFetcher"
+        },
+        {
+          "declared_names": [
+            "CftcSwapValuation"
+          ],
+          "conditional": false,
+          "fetcher": "CftcSwapValuationFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/cftc/openbb_cftc/__init__.py",
+      "source_sha256": "7107e4c334c9384cf68d05ff23969fd8e191bc1a15064c2bf45bdde3071575d0",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "deribit",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-deribit",
+      "website": "https://deribit.com/",
+      "credential_names": [],
+      "declared_models": [],
+      "unresolved_model_expressions": [
+        "_fetcher_dict"
+      ],
+      "source_path": "openbb_platform/providers/deribit/openbb_deribit/__init__.py",
+      "source_sha256": "a8e3f941ee3eb54a7c05bd6087556729ce0401de1817ab2b03a0009be273c85c",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "ECB",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-ecb",
+      "website": "https://data.ecb.europa.eu",
+      "credential_names": [],
+      "declared_models": [
+        {
+          "declared_names": [
+            "AvailableIndicators",
+            "AvailableEcbIndicators"
+          ],
+          "conditional": true,
+          "fetcher": "ECBAvailableIndicatorsFetcher"
+        },
+        {
+          "declared_names": [
+            "EconomicIndicators",
+            "EcbIndicators"
+          ],
+          "conditional": true,
+          "fetcher": "ECBEconomicIndicatorsFetcher"
+        },
+        {
+          "declared_names": [
+            "BalanceOfPayments",
+            "EcbBalanceOfPayments"
+          ],
+          "conditional": true,
+          "fetcher": "ECBBalanceOfPaymentsFetcher"
+        },
+        {
+          "declared_names": [
+            "EconomicCalendar",
+            "EcbReleaseCalendar"
+          ],
+          "conditional": true,
+          "fetcher": "ECBEconomicCalendarFetcher"
+        },
+        {
+          "declared_names": [
+            "CurrencyHistorical",
+            "EcbCurrencyHistorical"
+          ],
+          "conditional": true,
+          "fetcher": "ECBCurrencyHistoricalFetcher"
+        },
+        {
+          "declared_names": [
+            "CurrencyReferenceRates",
+            "EcbCurrencyReferenceRates"
+          ],
+          "conditional": true,
+          "fetcher": "ECBCurrencyReferenceRatesFetcher"
+        },
+        {
+          "declared_names": [
+            "YieldCurve",
+            "EcbYieldCurve"
+          ],
+          "conditional": true,
+          "fetcher": "ECBYieldCurveFetcher"
+        },
+        {
+          "declared_names": [
+            "EuroShortTermRate",
+            "EcbEuroShortTermRate"
+          ],
+          "conditional": true,
+          "fetcher": "ECBEuroShortTermRateFetcher"
+        },
+        {
+          "declared_names": [
+            "EcbKeyInterestRates"
+          ],
+          "conditional": false,
+          "fetcher": "ECBInterestRatesFetcher"
+        },
+        {
+          "declared_names": [
+            "EcbMfiInterestRates"
+          ],
+          "conditional": false,
+          "fetcher": "ECBMfiInterestRatesFetcher"
+        },
+        {
+          "declared_names": [
+            "EcbEligibleAssets"
+          ],
+          "conditional": false,
+          "fetcher": "ECBEligibleAssetsFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/ecb/openbb_ecb/__init__.py",
+      "source_sha256": "7a31cc76a9e38660aca4e2420245df1b35a2a35c826480838efb65cfefb1b5a1",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "eia",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-us-eia",
+      "website": "https://eia.gov/",
+      "credential_names": [
+        "api_key"
+      ],
+      "declared_models": [
+        {
+          "declared_names": [
+            "EiaDataBrowser"
+          ],
+          "conditional": false,
+          "fetcher": "EiaDataBrowserFetcher"
+        },
+        {
+          "declared_names": [
+            "EiaInternationalBiofuels"
+          ],
+          "conditional": false,
+          "fetcher": "EiaInternationalBiofuelsFetcher"
+        },
+        {
+          "declared_names": [
+            "EiaInternationalCoalProduction"
+          ],
+          "conditional": false,
+          "fetcher": "EiaInternationalCoalProductionFetcher"
+        },
+        {
+          "declared_names": [
+            "EiaInternationalCoalTrade"
+          ],
+          "conditional": false,
+          "fetcher": "EiaInternationalCoalTradeFetcher"
+        },
+        {
+          "declared_names": [
+            "EiaInternationalElectricity"
+          ],
+          "conditional": false,
+          "fetcher": "EiaInternationalElectricityFetcher"
+        },
+        {
+          "declared_names": [
+            "EiaInternationalEmissions"
+          ],
+          "conditional": false,
+          "fetcher": "EiaInternationalEmissionsFetcher"
+        },
+        {
+          "declared_names": [
+            "EiaInternationalEndUse"
+          ],
+          "conditional": false,
+          "fetcher": "EiaInternationalEndUseFetcher"
+        },
+        {
+          "declared_names": [
+            "EiaInternationalNaturalGas"
+          ],
+          "conditional": false,
+          "fetcher": "EiaInternationalNaturalGasFetcher"
+        },
+        {
+          "declared_names": [
+            "EiaInternationalPetroleum"
+          ],
+          "conditional": false,
+          "fetcher": "EiaInternationalPetroleumFetcher"
+        },
+        {
+          "declared_names": [
+            "EiaInternationalPrimaryEnergy"
+          ],
+          "conditional": false,
+          "fetcher": "EiaInternationalPrimaryEnergyFetcher"
+        },
+        {
+          "declared_names": [
+            "PetroleumStatusReport"
+          ],
+          "conditional": false,
+          "fetcher": "EiaPetroleumStatusReportFetcher"
+        },
+        {
+          "declared_names": [
+            "ShortTermEnergyOutlook"
+          ],
+          "conditional": false,
+          "fetcher": "EiaShortTermEnergyOutlookFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [
+        "DATASET_FETCHERS"
+      ],
+      "source_path": "openbb_platform/providers/eia/openbb_us_eia/__init__.py",
+      "source_sha256": "172757dffe3e885fdf26b9841e1ae3a747c9d558dad18c54bf1fc1f53bcce126",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "famafrench",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-famafrench",
+      "website": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+      "credential_names": [],
+      "declared_models": [
+        {
+          "declared_names": [
+            "FamaFrenchBreakpoints"
+          ],
+          "conditional": false,
+          "fetcher": "FamaFrenchBreakpointFetcher"
+        },
+        {
+          "declared_names": [
+            "FamaFrenchCountryPortfolioReturns"
+          ],
+          "conditional": false,
+          "fetcher": "FamaFrenchCountryPortfolioReturnsFetcher"
+        },
+        {
+          "declared_names": [
+            "FamaFrenchFactors"
+          ],
+          "conditional": false,
+          "fetcher": "FamaFrenchFactorsFetcher"
+        },
+        {
+          "declared_names": [
+            "FamaFrenchInternationalIndexReturns"
+          ],
+          "conditional": false,
+          "fetcher": "FamaFrenchInternationalIndexReturnsFetcher"
+        },
+        {
+          "declared_names": [
+            "FamaFrenchRegionalPortfolioReturns"
+          ],
+          "conditional": false,
+          "fetcher": "FamaFrenchRegionalPortfolioReturnsFetcher"
+        },
+        {
+          "declared_names": [
+            "FamaFrenchUSPortfolioReturns"
+          ],
+          "conditional": false,
+          "fetcher": "FamaFrenchUSPortfolioReturnsFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/famafrench/openbb_famafrench/__init__.py",
+      "source_sha256": "cd521072aad76e056c0d756f3979f4f7d34179d6438708b4917eb0599efd3a75",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "federal_reserve",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-federal-reserve",
+      "website": "https://www.federalreserve.gov/data.htm",
+      "credential_names": [],
+      "declared_models": [
+        {
+          "declared_names": [
+            "CentralBankHoldings",
+            "FederalReserveCentralBankHoldings"
+          ],
+          "conditional": true,
+          "fetcher": "FederalReserveCentralBankHoldingsFetcher"
+        },
+        {
+          "declared_names": [
+            "FomcDocuments",
+            "FederalReserveFomcDocuments"
+          ],
+          "conditional": true,
+          "fetcher": "FederalReserveFomcDocumentsFetcher"
+        },
+        {
+          "declared_names": [
+            "InflationExpectations",
+            "FederalReserveInflationExpectations"
+          ],
+          "conditional": true,
+          "fetcher": "FederalReserveInflationExpectationsFetcher"
+        },
+        {
+          "declared_names": [
+            "MoneyMeasures",
+            "FederalReserveMoneyMeasures"
+          ],
+          "conditional": true,
+          "fetcher": "FederalReserveMoneyMeasuresFetcher"
+        },
+        {
+          "declared_names": [
+            "PrimaryDealerFails",
+            "FederalReservePrimaryDealerFails"
+          ],
+          "conditional": true,
+          "fetcher": "FederalReservePrimaryDealerFailsFetcher"
+        },
+        {
+          "declared_names": [
+            "PrimaryDealerPositioning",
+            "FederalReservePrimaryDealerPositioning"
+          ],
+          "conditional": true,
+          "fetcher": "FederalReservePrimaryDealerPositioningFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalFundsRate",
+            "FederalReserveFederalFundsRate"
+          ],
+          "conditional": true,
+          "fetcher": "FederalReserveFederalFundsRateFetcher"
+        },
+        {
+          "declared_names": [
+            "OvernightBankFundingRate",
+            "FederalReserveOvernightBankFundingRate"
+          ],
+          "conditional": true,
+          "fetcher": "FederalReserveOvernightBankFundingRateFetcher"
+        },
+        {
+          "declared_names": [
+            "SOFR",
+            "FederalReserveSOFR"
+          ],
+          "conditional": true,
+          "fetcher": "FederalReserveSOFRFetcher"
+        },
+        {
+          "declared_names": [
+            "TreasuryRates",
+            "FederalReserveTreasuryRates"
+          ],
+          "conditional": true,
+          "fetcher": "FederalReserveTreasuryRatesFetcher"
+        },
+        {
+          "declared_names": [
+            "YieldCurve",
+            "FederalReserveYieldCurve"
+          ],
+          "conditional": true,
+          "fetcher": "FederalReserveYieldCurveFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDataDownload"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDataDownloadFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveInstitutions"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveInstitutionsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveCallReport"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveCallReportFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveCallReportSectioned"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveCallReportSectionedFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveUBPR"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveUBPRFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveExecutiveSummary"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveExecutiveSummaryFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveCustomPeerGroup"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveCustomPeerGroupFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePeerGroupAverage"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePeerGroupAverageFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePeerGroupBank"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePeerGroupBankFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePeerGroupDistribution"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePeerGroupDistributionFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveStateAverage"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveStateAverageFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveListOfBanksPeerGroup"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveListOfBanksPeerGroupFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveCountryExposure"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveCountryExposureFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveInternationalPortfolioInvestment"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveInternationalPortfolioInvestmentFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMoneyMarketFunds"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMoneyMarketFundsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveBhcpr"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveBhcprFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveBhcprReport"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveBhcprReportFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveFinancialReport"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveFinancialReportFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveFinancialReportPdf"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveFinancialReportPdfFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveLargeHoldingCompanies"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveLargeHoldingCompaniesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveInstitutionStructure"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveInstitutionStructureFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoNationalActivity"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoNationalActivityFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoFinancialConditions"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoFinancialConditionsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaAds"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaAdsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkSupplyChain"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkSupplyChainFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkCorporateDistress"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkCorporateDistressFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkConsumerExpectations"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkConsumerExpectationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkBusinessLeaders"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkBusinessLeadersFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkMarketExpectations"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkMarketExpectationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkMarketExpectationsReports"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkMarketExpectationsReportsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkNowcast"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkNowcastFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveClevelandInflation"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveClevelandInflationFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveClevelandInflationNowcast"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveClevelandInflationNowcastFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveClevelandMedianCpi"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveClevelandMedianCpiFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveClevelandMedianCpiComponents"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveClevelandMedianCpiComponentsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveClevelandSystemicRisk"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveClevelandSystemicRiskFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveClevelandPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveClevelandPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveClevelandPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveClevelandPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasManufacturing"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasManufacturingFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasServiceSector"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasServiceSectorFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasRetail"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasRetailFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasBanking"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasBankingFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasEnergy"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasEnergyFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasAgSurvey"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasAgSurveyFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasBreakeven"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasBreakevenFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasDgei"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasDgeiFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasGigafactory"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasGigafactoryFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasGovernmentDebt"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasGovernmentDebtFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasIgrea"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasIgreaFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasLithium"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasLithiumFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasTrimmedMeanPCE"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasTrimmedMeanPCEFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasWeeklyEconomic"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasWeeklyEconomicFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasLeadingIndex"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasLeadingIndexFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveDallasPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveDallasPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMinneapolisBusinessConditions"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMinneapolisBusinessConditionsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMinneapolisEmployment"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMinneapolisEmploymentFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMinneapolisUnemployment"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMinneapolisUnemploymentFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMinneapolisLaborForce"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMinneapolisLaborForceFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMinneapolisQuitsRate"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMinneapolisQuitsRateFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMinneapolisGdp"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMinneapolisGdpFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMinneapolisCpi"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMinneapolisCpiFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMinneapolisClaims"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMinneapolisClaimsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMinneapolisPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMinneapolisPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMinneapolisPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMinneapolisPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveMinneapolisJobOpenings"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveMinneapolisJobOpeningsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveStLouisFredMd"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveStLouisFredMdFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveStLouisFredQd"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveStLouisFredQdFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveStLouisNationalIndex"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveStLouisNationalIndexFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveStLouisPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveStLouisPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveStLouisPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveStLouisPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveAtlantaGdpNow"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveAtlantaGdpNowFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveAtlantaWageGrowth"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveAtlantaWageGrowthFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveAtlantaStickyCpi"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveAtlantaStickyCpiFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveAtlantaBusinessInflation"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveAtlantaBusinessInflationFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveAtlantaBusinessUncertainty"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveAtlantaBusinessUncertaintyFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveAtlantaMarketProbability"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveAtlantaMarketProbabilityFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveAtlantaTaylorRule"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveAtlantaTaylorRuleFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveAtlantaTaylorRuleMeasures"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveAtlantaTaylorRuleMeasuresFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveAtlantaTaylorRuleHeatmap"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveAtlantaTaylorRuleHeatmapFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveAtlantaPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveAtlantaPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveAtlantaPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveAtlantaPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityFinancialStress"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityFinancialStressFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityRiskIndex"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityRiskIndexFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityAgCreditSurvey"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityAgCreditSurveyFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityAgRates"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityAgRatesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityAgFinance"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityAgFinanceFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityAgTermsOfLending"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityAgTermsOfLendingFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityAgDistrictSurveys"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityAgDistrictSurveysFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityAgDatabookArchived"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityAgDatabookArchivedFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityPolicyRateUncertainty"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityPolicyRateUncertaintyFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityNaturalRate"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityNaturalRateFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityDivisionalLmci"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityDivisionalLmciFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveKansasCityPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveKansasCityPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveRichmondManufacturing"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveRichmondManufacturingFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveRichmondServiceSector"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveRichmondServiceSectorFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveRichmondStateSurvey"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveRichmondStateSurveyFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveRichmondCFO"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveRichmondCFOFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveRichmondNonEmployment"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveRichmondNonEmploymentFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveRichmondRecessionIndicator"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveRichmondRecessionIndicatorFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveRichmondPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveRichmondPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveRichmondPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveRichmondPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoEconomicConditions"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoEconomicConditionsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoRetailTrade"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoRetailTradeFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoLaborMarket"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoLaborMarketFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoFarmlandValues"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoFarmlandValuesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoAgCredit"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoAgCreditFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoFarmLoanRates"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoFarmLoanRatesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoBraveButtersKelley"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoBraveButtersKelleyFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoMidwestEconomy"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoMidwestEconomyFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveChicagoPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveChicagoPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaSpf"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaSpfFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaAnxious"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaAnxiousFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaGdpPlus"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaGdpPlusFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaPartisan"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaPartisanFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaCoincident"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaCoincidentFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaLivingston"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaLivingstonFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaManufacturing"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaManufacturingFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaNonmanufacturing"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaNonmanufacturingFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaAtsix"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaAtsixFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReservePhiladelphiaPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReservePhiladelphiaPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkEmpireState"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkEmpireStateFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkEmpireReports"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkEmpireReportsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkConsumerLaborMarket"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkConsumerLaborMarketFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkConsumerHousing"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkConsumerHousingFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkConsumerCreditAccess"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkConsumerCreditAccessFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkHouseholdDebt"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkHouseholdDebtFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkCoreTrendInflation"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkCoreTrendInflationFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveNewYorkPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveNewYorkPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveBostonEconomicIndicators"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveBostonEconomicIndicatorsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveBostonPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveBostonPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveBostonPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveBostonPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveSanFranciscoNewsSentiment"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveSanFranciscoNewsSentimentFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveSanFranciscoProxyFundsRate"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveSanFranciscoProxyFundsRateFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveSanFranciscoCyclicalPce"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveSanFranciscoCyclicalPceFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveSanFranciscoSupplyDemandPce"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveSanFranciscoSupplyDemandPceFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveSanFranciscoTfp"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveSanFranciscoTfpFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveSanFranciscoShortRatePath"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveSanFranciscoShortRatePathFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveSanFranciscoTermPremium"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveSanFranciscoTermPremiumFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveSanFranciscoPublicationSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveSanFranciscoPublicationSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalReserveSanFranciscoPublications"
+          ],
+          "conditional": false,
+          "fetcher": "FederalReserveSanFranciscoPublicationsFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/federal_reserve/openbb_federal_reserve/__init__.py",
+      "source_sha256": "32857249c8bcb48d4bb78eb85d94afdeb3e568f21507542b12f06442f344486a",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "finra",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-finra",
+      "website": "https://www.finra.org/finra-data",
+      "credential_names": [],
+      "declared_models": [],
+      "unresolved_model_expressions": [
+        "_fetcher_dict"
+      ],
+      "source_path": "openbb_platform/providers/finra/openbb_finra/__init__.py",
+      "source_sha256": "a4dff48d5e55143b333d22534a1b84bc122eafb760efd60b265191fa3394e093",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "fred",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-fred",
+      "website": "https://fred.stlouisfed.org",
+      "credential_names": [
+        "api_key"
+      ],
+      "declared_models": [
+        {
+          "declared_names": [
+            "BalanceOfPayments",
+            "FredBalanceOfPayments"
+          ],
+          "conditional": true,
+          "fetcher": "FredBalanceOfPaymentsFetcher"
+        },
+        {
+          "declared_names": [
+            "BondIndices",
+            "FredBondIndices"
+          ],
+          "conditional": true,
+          "fetcher": "FredBondIndicesFetcher"
+        },
+        {
+          "declared_names": [
+            "CommoditySpotPrices",
+            "FredCommoditySpotPrices"
+          ],
+          "conditional": true,
+          "fetcher": "FredCommoditySpotPricesFetcher"
+        },
+        {
+          "declared_names": [
+            "ConsumerPriceIndex",
+            "FredConsumerPriceIndex"
+          ],
+          "conditional": true,
+          "fetcher": "FREDConsumerPriceIndexFetcher"
+        },
+        {
+          "declared_names": [
+            "SOFR",
+            "FredSOFR"
+          ],
+          "conditional": true,
+          "fetcher": "FREDSOFRFetcher"
+        },
+        {
+          "declared_names": [
+            "EuroShortTermRate",
+            "FredEuroShortTermRate"
+          ],
+          "conditional": true,
+          "fetcher": "FredEuroShortTermRateFetcher"
+        },
+        {
+          "declared_names": [
+            "SONIA",
+            "FredSONIA"
+          ],
+          "conditional": true,
+          "fetcher": "FREDSONIAFetcher"
+        },
+        {
+          "declared_names": [
+            "Ameribor",
+            "FredAmeribor"
+          ],
+          "conditional": true,
+          "fetcher": "FredAmeriborFetcher"
+        },
+        {
+          "declared_names": [
+            "FederalFundsRate",
+            "FredFederalFundsRate"
+          ],
+          "conditional": true,
+          "fetcher": "FredFederalFundsRateFetcher"
+        },
+        {
+          "declared_names": [
+            "PROJECTIONS",
+            "FredPROJECTIONS"
+          ],
+          "conditional": true,
+          "fetcher": "FREDPROJECTIONFetcher"
+        },
+        {
+          "declared_names": [
+            "IORB",
+            "FredIORB"
+          ],
+          "conditional": true,
+          "fetcher": "FREDIORBFetcher"
+        },
+        {
+          "declared_names": [
+            "DiscountWindowPrimaryCreditRate",
+            "FredDiscountWindowPrimaryCreditRate"
+          ],
+          "conditional": true,
+          "fetcher": "FREDDiscountWindowPrimaryCreditRateFetcher"
+        },
+        {
+          "declared_names": [
+            "EconomicCalendar",
+            "FredEconomicCalendar"
+          ],
+          "conditional": true,
+          "fetcher": "FredEconomicCalendarFetcher"
+        },
+        {
+          "declared_names": [
+            "EuropeanCentralBankInterestRates",
+            "FredEuropeanCentralBankInterestRates"
+          ],
+          "conditional": true,
+          "fetcher": "FREDEuropeanCentralBankInterestRatesFetcher"
+        },
+        {
+          "declared_names": [
+            "ManufacturingOutlookNY",
+            "FredManufacturingOutlookNY"
+          ],
+          "conditional": true,
+          "fetcher": "FredManufacturingOutlookNYFetcher"
+        },
+        {
+          "declared_names": [
+            "ManufacturingOutlookTexas",
+            "FredManufacturingOutlookTexas"
+          ],
+          "conditional": true,
+          "fetcher": "FredManufacturingOutlookTexasFetcher"
+        },
+        {
+          "declared_names": [
+            "MortgageIndices",
+            "FredMortgageIndices"
+          ],
+          "conditional": true,
+          "fetcher": "FredMortgageIndicesFetcher"
+        },
+        {
+          "declared_names": [
+            "NonFarmPayrolls",
+            "FredNonFarmPayrolls"
+          ],
+          "conditional": true,
+          "fetcher": "FredNonFarmPayrollsFetcher"
+        },
+        {
+          "declared_names": [
+            "OvernightBankFundingRate",
+            "FredOvernightBankFundingRate"
+          ],
+          "conditional": true,
+          "fetcher": "FredOvernightBankFundingRateFetcher"
+        },
+        {
+          "declared_names": [
+            "PersonalConsumptionExpenditures",
+            "FredPersonalConsumptionExpenditures"
+          ],
+          "conditional": true,
+          "fetcher": "FredPersonalConsumptionExpendituresFetcher"
+        },
+        {
+          "declared_names": [
+            "CommercialPaper",
+            "FredCommercialPaper"
+          ],
+          "conditional": true,
+          "fetcher": "FREDCommercialPaperFetcher"
+        },
+        {
+          "declared_names": [
+            "FredReleaseTable"
+          ],
+          "conditional": false,
+          "fetcher": "FredReleaseTableFetcher"
+        },
+        {
+          "declared_names": [
+            "FredSearch"
+          ],
+          "conditional": false,
+          "fetcher": "FredSearchFetcher"
+        },
+        {
+          "declared_names": [
+            "FredSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FredSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FredRegional"
+          ],
+          "conditional": false,
+          "fetcher": "FredRegionalDataFetcher"
+        },
+        {
+          "declared_names": [
+            "RetailPrices",
+            "FredRetailPrices"
+          ],
+          "conditional": true,
+          "fetcher": "FredRetailPricesFetcher"
+        },
+        {
+          "declared_names": [
+            "SeniorLoanOfficerSurvey",
+            "FredSeniorLoanOfficerSurvey"
+          ],
+          "conditional": true,
+          "fetcher": "FredSeniorLoanOfficerSurveyFetcher"
+        },
+        {
+          "declared_names": [
+            "SpotRate",
+            "FredSpotRate"
+          ],
+          "conditional": true,
+          "fetcher": "FREDSpotRateFetcher"
+        },
+        {
+          "declared_names": [
+            "HighQualityMarketCorporateBond",
+            "FredHighQualityMarketCorporateBond"
+          ],
+          "conditional": true,
+          "fetcher": "FredHighQualityMarketCorporateBondFetcher"
+        },
+        {
+          "declared_names": [
+            "TreasuryConstantMaturity",
+            "FredTreasuryConstantMaturity"
+          ],
+          "conditional": true,
+          "fetcher": "FREDTreasuryConstantMaturityFetcher"
+        },
+        {
+          "declared_names": [
+            "SelectedTreasuryConstantMaturity",
+            "FredSelectedTreasuryConstantMaturity"
+          ],
+          "conditional": true,
+          "fetcher": "FREDSelectedTreasuryConstantMaturityFetcher"
+        },
+        {
+          "declared_names": [
+            "SelectedTreasuryBill",
+            "FredSelectedTreasuryBill"
+          ],
+          "conditional": true,
+          "fetcher": "FREDSelectedTreasuryBillFetcher"
+        },
+        {
+          "declared_names": [
+            "SurveyOfEconomicConditionsChicago",
+            "FredSurveyOfEconomicConditionsChicago"
+          ],
+          "conditional": true,
+          "fetcher": "FredSurveyOfEconomicConditionsChicagoFetcher"
+        },
+        {
+          "declared_names": [
+            "TipsYields",
+            "FredTipsYields"
+          ],
+          "conditional": true,
+          "fetcher": "FredTipsYieldsFetcher"
+        },
+        {
+          "declared_names": [
+            "UniversityOfMichigan",
+            "FredUniversityOfMichigan"
+          ],
+          "conditional": true,
+          "fetcher": "FredUofMichiganFetcher"
+        },
+        {
+          "declared_names": [
+            "YieldCurve",
+            "FredYieldCurve"
+          ],
+          "conditional": true,
+          "fetcher": "FREDYieldCurveFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/fred/openbb_fred/__init__.py",
+      "source_sha256": "8698965e5704c7d2ef3bd3aebe18464f9e0b45f2ffbd95c8d0654835785eacc2",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "congress_gov",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-government-us",
+      "website": "https://www.govinfo.gov",
+      "credential_names": [
+        "api_key"
+      ],
+      "declared_models": [
+        {
+          "declared_names": [
+            "CongressBills"
+          ],
+          "conditional": false,
+          "fetcher": "CongressBillsFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressLaws"
+          ],
+          "conditional": false,
+          "fetcher": "CongressLawsFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressCalendars"
+          ],
+          "conditional": false,
+          "fetcher": "CongressCalendarsFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressMandatedReports"
+          ],
+          "conditional": false,
+          "fetcher": "CongressMandatedReportsFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressBillInfo"
+          ],
+          "conditional": false,
+          "fetcher": "CongressBillInfoFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressBillText"
+          ],
+          "conditional": false,
+          "fetcher": "CongressBillTextFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressAmendments"
+          ],
+          "conditional": false,
+          "fetcher": "CongressAmendmentsFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressAmendmentInfo"
+          ],
+          "conditional": false,
+          "fetcher": "CongressAmendmentInfoFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressAmendmentText"
+          ],
+          "conditional": false,
+          "fetcher": "CongressAmendmentTextFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressCommitteeInfo"
+          ],
+          "conditional": false,
+          "fetcher": "CongressCommitteeInfoFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressCommitteeDocuments"
+          ],
+          "conditional": false,
+          "fetcher": "CongressCommitteeDocumentsFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressSearch"
+          ],
+          "conditional": false,
+          "fetcher": "CongressSearchFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressMembers"
+          ],
+          "conditional": false,
+          "fetcher": "CongressMembersFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressMemberVotes"
+          ],
+          "conditional": false,
+          "fetcher": "CongressMemberVotesFetcher"
+        },
+        {
+          "declared_names": [
+            "CongressMemberLegislation"
+          ],
+          "conditional": false,
+          "fetcher": "CongressMemberLegislationFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/government_us/openbb_government_us/congress/__init__.py",
+      "source_sha256": "cffe819bd724ed2930115f7a0dc42ea874674dde1f60c3d05a4538291122ecf6",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "us_treasury",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-government-us",
+      "website": "https://fiscaldata.treasury.gov",
+      "credential_names": [],
+      "declared_models": [
+        {
+          "declared_names": [
+            "DailyTreasuryStatement"
+          ],
+          "conditional": false,
+          "fetcher": "DailyTreasuryStatementFetcher"
+        },
+        {
+          "declared_names": [
+            "DebtToPenny"
+          ],
+          "conditional": false,
+          "fetcher": "DebtToPennyFetcher"
+        },
+        {
+          "declared_names": [
+            "TreasuryAuctionResults"
+          ],
+          "conditional": false,
+          "fetcher": "TreasuryAuctionResultsFetcher"
+        },
+        {
+          "declared_names": [
+            "TreasuryAuctions"
+          ],
+          "conditional": false,
+          "fetcher": "UsTreasuryAuctionsFetcher"
+        },
+        {
+          "declared_names": [
+            "TreasuryBillOfferings"
+          ],
+          "conditional": false,
+          "fetcher": "TreasuryBillOfferingsFetcher"
+        },
+        {
+          "declared_names": [
+            "TreasuryBulletin"
+          ],
+          "conditional": false,
+          "fetcher": "TreasuryBulletinFetcher"
+        },
+        {
+          "declared_names": [
+            "TreasuryPrices"
+          ],
+          "conditional": false,
+          "fetcher": "UsTreasuryPricesFetcher"
+        },
+        {
+          "declared_names": [
+            "UpcomingTreasuryAuctions"
+          ],
+          "conditional": false,
+          "fetcher": "UpcomingTreasuryAuctionsFetcher"
+        },
+        {
+          "declared_names": [
+            "UsSpendingAward"
+          ],
+          "conditional": false,
+          "fetcher": "UsSpendingAwardFetcher"
+        },
+        {
+          "declared_names": [
+            "UsSpendingAwardSearch"
+          ],
+          "conditional": false,
+          "fetcher": "UsSpendingAwardSearchFetcher"
+        },
+        {
+          "declared_names": [
+            "UsSpendingExplorer"
+          ],
+          "conditional": false,
+          "fetcher": "UsSpendingExplorerFetcher"
+        },
+        {
+          "declared_names": [
+            "UsSpendingRecipientAwards"
+          ],
+          "conditional": false,
+          "fetcher": "UsSpendingRecipientAwardsFetcher"
+        },
+        {
+          "declared_names": [
+            "UsSpendingRecipientSearch"
+          ],
+          "conditional": false,
+          "fetcher": "UsSpendingRecipientSearchFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/government_us/openbb_government_us/treasury/__init__.py",
+      "source_sha256": "33bb2b8b857b6ff0910274b1fc2c0fc40af833606f1c8dae05b9705c8dd9fdae",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "usda",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-government-us",
+      "website": "https://www.usda.gov",
+      "credential_names": [],
+      "declared_models": [
+        {
+          "declared_names": [
+            "AdoptionOfGeneticallyEngineeredCropsInTheUnitedStates"
+          ],
+          "conditional": false,
+          "fetcher": "AdoptionOfGeneticallyEngineeredCropsInTheUnitedStatesFetcher"
+        },
+        {
+          "declared_names": [
+            "AgriculturalAndFoodRdExpenditures"
+          ],
+          "conditional": false,
+          "fetcher": "AgriculturalAndFoodRdExpendituresFetcher"
+        },
+        {
+          "declared_names": [
+            "AgriculturalExchangeRates"
+          ],
+          "conditional": false,
+          "fetcher": "AgriculturalExchangeRatesFetcher"
+        },
+        {
+          "declared_names": [
+            "AgriculturalProductivity"
+          ],
+          "conditional": false,
+          "fetcher": "AgriculturalProductivityFetcher"
+        },
+        {
+          "declared_names": [
+            "AgriculturalTradeMultipliers"
+          ],
+          "conditional": false,
+          "fetcher": "AgriculturalTradeMultipliersFetcher"
+        },
+        {
+          "declared_names": [
+            "AreaAndRoadRuggednessScales"
+          ],
+          "conditional": false,
+          "fetcher": "AreaAndRoadRuggednessScalesFetcher"
+        },
+        {
+          "declared_names": [
+            "CommodityCostsAndReturns"
+          ],
+          "conditional": false,
+          "fetcher": "CommodityCostsAndReturnsFetcher"
+        },
+        {
+          "declared_names": [
+            "CommodityPsdData"
+          ],
+          "conditional": false,
+          "fetcher": "UsdaCommodityPsdDataFetcher"
+        },
+        {
+          "declared_names": [
+            "CommodityPsdReport"
+          ],
+          "conditional": false,
+          "fetcher": "UsdaCommodityPsdReportFetcher"
+        },
+        {
+          "declared_names": [
+            "CommutingZonesAndLaborMarketAreas"
+          ],
+          "conditional": false,
+          "fetcher": "CommutingZonesAndLaborMarketAreasFetcher"
+        },
+        {
+          "declared_names": [
+            "CostEstimatesOfFoodborneIllnesses"
+          ],
+          "conditional": false,
+          "fetcher": "CostEstimatesOfFoodborneIllnessesFetcher"
+        },
+        {
+          "declared_names": [
+            "CottonWoolAndTextileData"
+          ],
+          "conditional": false,
+          "fetcher": "CottonWoolAndTextileDataFetcher"
+        },
+        {
+          "declared_names": [
+            "CountyTypologyCodes"
+          ],
+          "conditional": false,
+          "fetcher": "CountyTypologyCodesFetcher"
+        },
+        {
+          "declared_names": [
+            "DairyData"
+          ],
+          "conditional": false,
+          "fetcher": "DairyDataFetcher"
+        },
+        {
+          "declared_names": [
+            "EatingAndHealthModuleAtus"
+          ],
+          "conditional": false,
+          "fetcher": "EatingAndHealthModuleAtusFetcher"
+        },
+        {
+          "declared_names": [
+            "ErsPublicationDownload"
+          ],
+          "conditional": false,
+          "fetcher": "ErsPublicationDownloadFetcher"
+        },
+        {
+          "declared_names": [
+            "ErsPublications"
+          ],
+          "conditional": false,
+          "fetcher": "ErsPublicationsFetcher"
+        },
+        {
+          "declared_names": [
+            "FarmHouseholdIncomeAndCharacteristics"
+          ],
+          "conditional": false,
+          "fetcher": "FarmHouseholdIncomeAndCharacteristicsFetcher"
+        },
+        {
+          "declared_names": [
+            "FarmIncomeAndWealthStatistics"
+          ],
+          "conditional": false,
+          "fetcher": "FarmIncomeAndWealthStatisticsFetcher"
+        },
+        {
+          "declared_names": [
+            "FarmToConsumerPriceSpreads"
+          ],
+          "conditional": false,
+          "fetcher": "FarmToConsumerPriceSpreadsFetcher"
+        },
+        {
+          "declared_names": [
+            "FasBellReport"
+          ],
+          "conditional": false,
+          "fetcher": "FasBellReportFetcher"
+        },
+        {
+          "declared_names": [
+            "FasReportCalendar"
+          ],
+          "conditional": false,
+          "fetcher": "FasReportCalendarFetcher"
+        },
+        {
+          "declared_names": [
+            "FeedGrainsDatabase"
+          ],
+          "conditional": false,
+          "fetcher": "FeedGrainsDatabaseFetcher"
+        },
+        {
+          "declared_names": [
+            "FertilizerUseAndPrice"
+          ],
+          "conditional": false,
+          "fetcher": "FertilizerUseAndPriceFetcher"
+        },
+        {
+          "declared_names": [
+            "FoodAtHomeMonthlyAreaPrices"
+          ],
+          "conditional": false,
+          "fetcher": "FoodAtHomeMonthlyAreaPricesFetcher"
+        },
+        {
+          "declared_names": [
+            "FoodAvailabilityPerCapitaDataSystem"
+          ],
+          "conditional": false,
+          "fetcher": "FoodAvailabilityPerCapitaDataSystemFetcher"
+        },
+        {
+          "declared_names": [
+            "FoodConsumptionNutrientIntakesAndDietQuality"
+          ],
+          "conditional": false,
+          "fetcher": "FoodConsumptionNutrientIntakesAndDietQualityFetcher"
+        },
+        {
+          "declared_names": [
+            "FoodDollarSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FoodDollarSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FoodExpenditureSeries"
+          ],
+          "conditional": false,
+          "fetcher": "FoodExpenditureSeriesFetcher"
+        },
+        {
+          "declared_names": [
+            "FoodPriceOutlook"
+          ],
+          "conditional": false,
+          "fetcher": "FoodPriceOutlookFetcher"
+        },
+        {
+          "declared_names": [
+            "FoodSecurityInTheUnitedStates"
+          ],
+          "conditional": false,
+          "fetcher": "FoodSecurityInTheUnitedStatesFetcher"
+        },
+        {
+          "declared_names": [
+            "FrontierAndRemoteAreaCodes"
+          ],
+          "conditional": false,
+          "fetcher": "FrontierAndRemoteAreaCodesFetcher"
+        },
+        {
+          "declared_names": [
+            "FruitAndTreeNutsData"
+          ],
+          "conditional": false,
+          "fetcher": "FruitAndTreeNutsDataFetcher"
+        },
+        {
+          "declared_names": [
+            "FruitAndVegetablePrices"
+          ],
+          "conditional": false,
+          "fetcher": "FruitAndVegetablePricesFetcher"
+        },
+        {
+          "declared_names": [
+            "GlobalFoodAssessment"
+          ],
+          "conditional": false,
+          "fetcher": "GlobalFoodAssessmentFetcher"
+        },
+        {
+          "declared_names": [
+            "InternationalAgriculturalProductivity"
+          ],
+          "conditional": false,
+          "fetcher": "InternationalAgriculturalProductivityFetcher"
+        },
+        {
+          "declared_names": [
+            "InternationalBaselineData"
+          ],
+          "conditional": false,
+          "fetcher": "InternationalBaselineDataFetcher"
+        },
+        {
+          "declared_names": [
+            "InternationalMacroeconomicDataSet"
+          ],
+          "conditional": false,
+          "fetcher": "InternationalMacroeconomicDataSetFetcher"
+        },
+        {
+          "declared_names": [
+            "LivestockAndMeatDomesticData"
+          ],
+          "conditional": false,
+          "fetcher": "LivestockAndMeatDomesticDataFetcher"
+        },
+        {
+          "declared_names": [
+            "LivestockAndMeatInternationalTradeData"
+          ],
+          "conditional": false,
+          "fetcher": "LivestockAndMeatInternationalTradeDataFetcher"
+        },
+        {
+          "declared_names": [
+            "MajorLandUses"
+          ],
+          "conditional": false,
+          "fetcher": "MajorLandUsesFetcher"
+        },
+        {
+          "declared_names": [
+            "MeatPriceSpreads"
+          ],
+          "conditional": false,
+          "fetcher": "MeatPriceSpreadsFetcher"
+        },
+        {
+          "declared_names": [
+            "MilkCostOfProduction"
+          ],
+          "conditional": false,
+          "fetcher": "MilkCostOfProductionFetcher"
+        },
+        {
+          "declared_names": [
+            "NaturalAmenitiesScale"
+          ],
+          "conditional": false,
+          "fetcher": "NaturalAmenitiesScaleFetcher"
+        },
+        {
+          "declared_names": [
+            "NormalizedPrices"
+          ],
+          "conditional": false,
+          "fetcher": "NormalizedPricesFetcher"
+        },
+        {
+          "declared_names": [
+            "OilCropsYearbook"
+          ],
+          "conditional": false,
+          "fetcher": "OilCropsYearbookFetcher"
+        },
+        {
+          "declared_names": [
+            "PovertyAreaMeasures"
+          ],
+          "conditional": false,
+          "fetcher": "PovertyAreaMeasuresFetcher"
+        },
+        {
+          "declared_names": [
+            "PurchaseToPlate"
+          ],
+          "conditional": false,
+          "fetcher": "PurchaseToPlateFetcher"
+        },
+        {
+          "declared_names": [
+            "ResourceRequirementsOfFoodDemand"
+          ],
+          "conditional": false,
+          "fetcher": "ResourceRequirementsOfFoodDemandFetcher"
+        },
+        {
+          "declared_names": [
+            "RiceYearbook"
+          ],
+          "conditional": false,
+          "fetcher": "RiceYearbookFetcher"
+        },
+        {
+          "declared_names": [
+            "RuralUrbanCommutingAreaCodes"
+          ],
+          "conditional": false,
+          "fetcher": "RuralUrbanCommutingAreaCodesFetcher"
+        },
+        {
+          "declared_names": [
+            "RuralUrbanContinuumCodes"
+          ],
+          "conditional": false,
+          "fetcher": "RuralUrbanContinuumCodesFetcher"
+        },
+        {
+          "declared_names": [
+            "SeasonAveragePriceForecasts"
+          ],
+          "conditional": false,
+          "fetcher": "SeasonAveragePriceForecastsFetcher"
+        },
+        {
+          "declared_names": [
+            "SnapPolicyDataSets"
+          ],
+          "conditional": false,
+          "fetcher": "SnapPolicyDataSetsFetcher"
+        },
+        {
+          "declared_names": [
+            "StateAgriculturalTrade"
+          ],
+          "conditional": false,
+          "fetcher": "StateAgriculturalTradeFetcher"
+        },
+        {
+          "declared_names": [
+            "SugarSweetenersYearbook"
+          ],
+          "conditional": false,
+          "fetcher": "SugarSweetenersYearbookFetcher"
+        },
+        {
+          "declared_names": [
+            "UrbanInfluenceCodes"
+          ],
+          "conditional": false,
+          "fetcher": "UrbanInfluenceCodesFetcher"
+        },
+        {
+          "declared_names": [
+            "UsAgriculturalTrade"
+          ],
+          "conditional": false,
+          "fetcher": "UsAgriculturalTradeFetcher"
+        },
+        {
+          "declared_names": [
+            "UsBioenergyStatistics"
+          ],
+          "conditional": false,
+          "fetcher": "UsBioenergyStatisticsFetcher"
+        },
+        {
+          "declared_names": [
+            "UsFoodImports"
+          ],
+          "conditional": false,
+          "fetcher": "UsFoodImportsFetcher"
+        },
+        {
+          "declared_names": [
+            "VegetablesAndPulses"
+          ],
+          "conditional": false,
+          "fetcher": "VegetablesAndPulsesFetcher"
+        },
+        {
+          "declared_names": [
+            "WeatherBulletin"
+          ],
+          "conditional": false,
+          "fetcher": "UsdaWeatherBulletinFetcher"
+        },
+        {
+          "declared_names": [
+            "WeatherBulletinDownload"
+          ],
+          "conditional": false,
+          "fetcher": "UsdaWeatherBulletinDownloadFetcher"
+        },
+        {
+          "declared_names": [
+            "WheatData"
+          ],
+          "conditional": false,
+          "fetcher": "WheatDataFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/government_us/openbb_government_us/usda/__init__.py",
+      "source_sha256": "319ea530e6fd894134a0226c338a1c36e6e591ec14390952ee72540a59d53b90",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "imf",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-imf",
+      "website": "https://datahelp.imf.org/knowledgebase/articles/667681-using-json-restful-web-service",
+      "credential_names": [],
+      "declared_models": [
+        {
+          "declared_names": [
+            "AvailableIndicators",
+            "AvailableImfIndicators"
+          ],
+          "conditional": true,
+          "fetcher": "ImfAvailableIndicatorsFetcher"
+        },
+        {
+          "declared_names": [
+            "BalanceOfPayments",
+            "ImfBalanceOfPayments"
+          ],
+          "conditional": true,
+          "fetcher": "ImfBalanceOfPaymentsFetcher"
+        },
+        {
+          "declared_names": [
+            "ConsumerPriceIndex",
+            "ImfConsumerPriceIndex"
+          ],
+          "conditional": true,
+          "fetcher": "ImfConsumerPriceIndexFetcher"
+        },
+        {
+          "declared_names": [
+            "ContainerMetrics"
+          ],
+          "conditional": false,
+          "fetcher": "ImfContainerMetricsFetcher"
+        },
+        {
+          "declared_names": [
+            "CountryActivity"
+          ],
+          "conditional": false,
+          "fetcher": "ImfCountryActivityFetcher"
+        },
+        {
+          "declared_names": [
+            "DirectionOfTrade",
+            "ImfDirectionOfTrade"
+          ],
+          "conditional": true,
+          "fetcher": "ImfDirectionOfTradeFetcher"
+        },
+        {
+          "declared_names": [
+            "DisruptionEvents"
+          ],
+          "conditional": false,
+          "fetcher": "ImfDisruptionEventsFetcher"
+        },
+        {
+          "declared_names": [
+            "DisruptionSankey"
+          ],
+          "conditional": false,
+          "fetcher": "ImfDisruptionSankeyFetcher"
+        },
+        {
+          "declared_names": [
+            "EconomicIndicators",
+            "ImfIndicators"
+          ],
+          "conditional": true,
+          "fetcher": "ImfEconomicIndicatorsFetcher"
+        },
+        {
+          "declared_names": [
+            "MaritimeChokePointInfo",
+            "ImfMaritimeChokePointInfo"
+          ],
+          "conditional": true,
+          "fetcher": "ImfMaritimeChokePointInfoFetcher"
+        },
+        {
+          "declared_names": [
+            "MaritimeChokePointVolume",
+            "ImfMaritimeChokePointVolume"
+          ],
+          "conditional": true,
+          "fetcher": "ImfMaritimeChokePointVolumeFetcher"
+        },
+        {
+          "declared_names": [
+            "MonthlyTrade"
+          ],
+          "conditional": false,
+          "fetcher": "ImfMonthlyTradeFetcher"
+        },
+        {
+          "declared_names": [
+            "PortInfo",
+            "ImfPortInfo"
+          ],
+          "conditional": true,
+          "fetcher": "ImfPortInfoFetcher"
+        },
+        {
+          "declared_names": [
+            "PortVolume",
+            "ImfPortVolume"
+          ],
+          "conditional": true,
+          "fetcher": "ImfPortVolumeFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/imf/openbb_imf/__init__.py",
+      "source_sha256": "103a588072a62f880dbaa10dae0a08844c59c2beec35bb22cf67bb711de4d164",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "jodi",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-jodi",
+      "website": "https://www.jodidata.org",
+      "credential_names": [],
+      "declared_models": [
+        {
+          "declared_names": [
+            "JodiGasBalance"
+          ],
+          "conditional": false,
+          "fetcher": "JodiGasBalanceFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiGasDemand"
+          ],
+          "conditional": false,
+          "fetcher": "JodiGasDemandFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiGasExports"
+          ],
+          "conditional": false,
+          "fetcher": "JodiGasExportsFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiGasImports"
+          ],
+          "conditional": false,
+          "fetcher": "JodiGasImportsFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiGasProduction"
+          ],
+          "conditional": false,
+          "fetcher": "JodiGasProductionFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiGasStocks"
+          ],
+          "conditional": false,
+          "fetcher": "JodiGasStocksFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiOilBalance"
+          ],
+          "conditional": false,
+          "fetcher": "JodiOilBalanceFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiOilDemand"
+          ],
+          "conditional": false,
+          "fetcher": "JodiOilDemandFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiOilDemandByProduct"
+          ],
+          "conditional": false,
+          "fetcher": "JodiOilDemandByProductFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiOilExports"
+          ],
+          "conditional": false,
+          "fetcher": "JodiOilExportsFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiOilImports"
+          ],
+          "conditional": false,
+          "fetcher": "JodiOilImportsFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiOilProduction"
+          ],
+          "conditional": false,
+          "fetcher": "JodiOilProductionFetcher"
+        },
+        {
+          "declared_names": [
+            "JodiOilStocks"
+          ],
+          "conditional": false,
+          "fetcher": "JodiOilStocksFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/jodi/openbb_jodi/__init__.py",
+      "source_sha256": "8d025f462cd4d7b56e44078f78cdf6e6f8255ca5f0419881d5f7ac886f073217",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "nasdaq",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-nasdaq",
+      "website": "https://www.nasdaq.com",
+      "credential_names": [],
+      "declared_models": [],
+      "unresolved_model_expressions": [
+        "_fetcher_dict"
+      ],
+      "source_path": "openbb_platform/providers/nasdaq/openbb_nasdaq/__init__.py",
+      "source_sha256": "6f9bd472534c8ffd6a528abc17d4195a339fcc500b217a0966a9403661af2309",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "oecd",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-oecd",
+      "website": "https://data-explorer.oecd.org/",
+      "credential_names": [],
+      "declared_models": [
+        {
+          "declared_names": [
+            "AvailableIndicators",
+            "AvailableOecdIndicators"
+          ],
+          "conditional": true,
+          "fetcher": "OecdAvailableIndicatorsFetcher"
+        },
+        {
+          "declared_names": [
+            "EconomicIndicators",
+            "OecdIndicators"
+          ],
+          "conditional": true,
+          "fetcher": "OecdEconomicIndicatorsFetcher"
+        },
+        {
+          "declared_names": [
+            "BalanceOfPayments",
+            "OecdBalanceOfPayments"
+          ],
+          "conditional": true,
+          "fetcher": "OECDBalanceOfPaymentsFetcher"
+        },
+        {
+          "declared_names": [
+            "CompositeLeadingIndicator",
+            "OecdCompositeLeadingIndicator"
+          ],
+          "conditional": true,
+          "fetcher": "OECDCompositeLeadingIndicatorFetcher"
+        },
+        {
+          "declared_names": [
+            "ConsumerPriceIndex",
+            "OecdConsumerPriceIndex"
+          ],
+          "conditional": true,
+          "fetcher": "OECDCPIFetcher"
+        },
+        {
+          "declared_names": [
+            "CountryInterestRates",
+            "OecdCountryInterestRates"
+          ],
+          "conditional": true,
+          "fetcher": "OecdCountryInterestRatesFetcher"
+        },
+        {
+          "declared_names": [
+            "GdpNominal",
+            "OecdGdpNominal"
+          ],
+          "conditional": true,
+          "fetcher": "OECDGdpNominalFetcher"
+        },
+        {
+          "declared_names": [
+            "GdpReal",
+            "OecdGdpReal"
+          ],
+          "conditional": true,
+          "fetcher": "OECDGdpRealFetcher"
+        },
+        {
+          "declared_names": [
+            "GdpForecast",
+            "OecdGdpForecast"
+          ],
+          "conditional": true,
+          "fetcher": "OECDGdpForecastFetcher"
+        },
+        {
+          "declared_names": [
+            "HousePriceIndex",
+            "OecdHousePriceIndex"
+          ],
+          "conditional": true,
+          "fetcher": "OECDHousePriceIndexFetcher"
+        },
+        {
+          "declared_names": [
+            "SharePriceIndex",
+            "OecdSharePriceIndex"
+          ],
+          "conditional": true,
+          "fetcher": "OECDSharePriceIndexFetcher"
+        },
+        {
+          "declared_names": [
+            "Unemployment",
+            "OecdUnemployment"
+          ],
+          "conditional": true,
+          "fetcher": "OECDUnemploymentFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/oecd/openbb_oecd/__init__.py",
+      "source_sha256": "1b31a7efc1efc8775a02967d628cd6ef110440ec74b941d9cf2f2e4f2ca664d4",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "sec",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-sec",
+      "website": "https://www.sec.gov/data",
+      "credential_names": [],
+      "declared_models": [
+        {
+          "declared_names": [
+            "BalanceSheet",
+            "SecBalanceSheet"
+          ],
+          "conditional": true,
+          "fetcher": "SecBalanceSheetFetcher"
+        },
+        {
+          "declared_names": [
+            "BalanceSheetGrowth",
+            "SecBalanceSheetGrowth"
+          ],
+          "conditional": true,
+          "fetcher": "SecBalanceSheetGrowthFetcher"
+        },
+        {
+          "declared_names": [
+            "CashFlowStatement",
+            "SecCashFlowStatement"
+          ],
+          "conditional": true,
+          "fetcher": "SecCashFlowStatementFetcher"
+        },
+        {
+          "declared_names": [
+            "CashFlowStatementGrowth",
+            "SecCashFlowStatementGrowth"
+          ],
+          "conditional": true,
+          "fetcher": "SecCashFlowStatementGrowthFetcher"
+        },
+        {
+          "declared_names": [
+            "CikMap"
+          ],
+          "conditional": false,
+          "fetcher": "SecCikMapFetcher"
+        },
+        {
+          "declared_names": [
+            "CompanyFilings",
+            "SecCompanyFilings"
+          ],
+          "conditional": true,
+          "fetcher": "SecCompanyFilingsFetcher"
+        },
+        {
+          "declared_names": [
+            "CompareCompanyFacts",
+            "SecCompareCompanyFacts"
+          ],
+          "conditional": true,
+          "fetcher": "SecCompareCompanyFactsFetcher"
+        },
+        {
+          "declared_names": [
+            "EquityFTD",
+            "SecEquityFtd"
+          ],
+          "conditional": true,
+          "fetcher": "SecEquityFtdFetcher"
+        },
+        {
+          "declared_names": [
+            "EquitySearch",
+            "SecEquitySearch"
+          ],
+          "conditional": true,
+          "fetcher": "SecEquitySearchFetcher"
+        },
+        {
+          "declared_names": [
+            "Filings"
+          ],
+          "conditional": false,
+          "fetcher": "SecCompanyFilingsFetcher"
+        },
+        {
+          "declared_names": [
+            "Form13FHR",
+            "SecForm13FHR"
+          ],
+          "conditional": true,
+          "fetcher": "SecForm13FHRFetcher"
+        },
+        {
+          "declared_names": [
+            "SecFullTextSearch"
+          ],
+          "conditional": false,
+          "fetcher": "SecFullTextSearchFetcher"
+        },
+        {
+          "declared_names": [
+            "SecHtmFile"
+          ],
+          "conditional": false,
+          "fetcher": "SecHtmFileFetcher"
+        },
+        {
+          "declared_names": [
+            "IncomeStatement",
+            "SecIncomeStatement"
+          ],
+          "conditional": true,
+          "fetcher": "SecIncomeStatementFetcher"
+        },
+        {
+          "declared_names": [
+            "IncomeStatementGrowth",
+            "SecIncomeStatementGrowth"
+          ],
+          "conditional": true,
+          "fetcher": "SecIncomeStatementGrowthFetcher"
+        },
+        {
+          "declared_names": [
+            "InsiderTrading",
+            "SecInsiderTrading"
+          ],
+          "conditional": true,
+          "fetcher": "SecInsiderTradingFetcher"
+        },
+        {
+          "declared_names": [
+            "InstitutionsSearch"
+          ],
+          "conditional": false,
+          "fetcher": "SecInstitutionsSearchFetcher"
+        },
+        {
+          "declared_names": [
+            "SecAdviserFirms"
+          ],
+          "conditional": false,
+          "fetcher": "SecAdviserFirmsFetcher"
+        },
+        {
+          "declared_names": [
+            "SecAdviserIndividuals"
+          ],
+          "conditional": false,
+          "fetcher": "SecAdviserIndividualsFetcher"
+        },
+        {
+          "declared_names": [
+            "SecAdviserDocuments"
+          ],
+          "conditional": false,
+          "fetcher": "SecAdviserDocumentsFetcher"
+        },
+        {
+          "declared_names": [
+            "SecAdviserUniverse"
+          ],
+          "conditional": false,
+          "fetcher": "SecAdviserUniverseFetcher"
+        },
+        {
+          "declared_names": [
+            "LatestFinancialReports",
+            "SecLatestFinancialReports"
+          ],
+          "conditional": true,
+          "fetcher": "SecLatestFinancialReportsFetcher"
+        },
+        {
+          "declared_names": [
+            "ManagementDiscussionAnalysis",
+            "SecManagementDiscussionAnalysis"
+          ],
+          "conditional": true,
+          "fetcher": "SecManagementDiscussionAnalysisFetcher"
+        },
+        {
+          "declared_names": [
+            "NportDisclosure",
+            "SecNportDisclosure"
+          ],
+          "conditional": true,
+          "fetcher": "SecNportDisclosureFetcher"
+        },
+        {
+          "declared_names": [
+            "SecNportFundMetrics"
+          ],
+          "conditional": false,
+          "fetcher": "SecNportFundMetricsFetcher"
+        },
+        {
+          "declared_names": [
+            "RssLitigation"
+          ],
+          "conditional": false,
+          "fetcher": "SecRssLitigationFetcher"
+        },
+        {
+          "declared_names": [
+            "SchemaFiles"
+          ],
+          "conditional": false,
+          "fetcher": "SecSchemaFilesFetcher"
+        },
+        {
+          "declared_names": [
+            "SecAsFiledStatements"
+          ],
+          "conditional": false,
+          "fetcher": "SecAsFiledStatementsFetcher"
+        },
+        {
+          "declared_names": [
+            "SecBeneficialOwnership"
+          ],
+          "conditional": false,
+          "fetcher": "SecBeneficialOwnershipFetcher"
+        },
+        {
+          "declared_names": [
+            "SecCompanyOverview"
+          ],
+          "conditional": false,
+          "fetcher": "SecCompanyOverviewFetcher"
+        },
+        {
+          "declared_names": [
+            "SecDisclosures"
+          ],
+          "conditional": false,
+          "fetcher": "SecDisclosuresFetcher"
+        },
+        {
+          "declared_names": [
+            "SecExecutiveCompensation"
+          ],
+          "conditional": false,
+          "fetcher": "SecExecutiveCompensationFetcher"
+        },
+        {
+          "declared_names": [
+            "SecExhibit"
+          ],
+          "conditional": false,
+          "fetcher": "SecExhibitFetcher"
+        },
+        {
+          "declared_names": [
+            "SecFiling"
+          ],
+          "conditional": false,
+          "fetcher": "SecFilingFetcher"
+        },
+        {
+          "declared_names": [
+            "SecLegalProceedings"
+          ],
+          "conditional": false,
+          "fetcher": "SecLegalProceedingsFetcher"
+        },
+        {
+          "declared_names": [
+            "SecManagementProfiles"
+          ],
+          "conditional": false,
+          "fetcher": "SecManagementProfilesFetcher"
+        },
+        {
+          "declared_names": [
+            "SecPayVersusPerformance"
+          ],
+          "conditional": false,
+          "fetcher": "SecPayVersusPerformanceFetcher"
+        },
+        {
+          "declared_names": [
+            "SecRiskFactors"
+          ],
+          "conditional": false,
+          "fetcher": "SecRiskFactorsFetcher"
+        },
+        {
+          "declared_names": [
+            "SecSegmentRevenue"
+          ],
+          "conditional": false,
+          "fetcher": "SecSegmentRevenueFetcher"
+        },
+        {
+          "declared_names": [
+            "SicSearch"
+          ],
+          "conditional": false,
+          "fetcher": "SecSicSearchFetcher"
+        },
+        {
+          "declared_names": [
+            "SymbolMap"
+          ],
+          "conditional": false,
+          "fetcher": "SecSymbolMapFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/sec/openbb_sec/__init__.py",
+      "source_sha256": "386c58cd74f02938ab2e0f01ab3e63c80b410c85f67ad19fd52e876729426db3",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    },
+    {
+      "id": "tmx",
+      "origin": "openbb-repository-snapshot",
+      "package": "openbb-tmx",
+      "website": "https://www.tmx.com",
+      "credential_names": [],
+      "declared_models": [
+        {
+          "declared_names": [
+            "AvailableIndices",
+            "TmxAvailableIndices"
+          ],
+          "conditional": true,
+          "fetcher": "TmxAvailableIndicesFetcher"
+        },
+        {
+          "declared_names": [
+            "BalanceSheet",
+            "TmxBalanceSheet"
+          ],
+          "conditional": true,
+          "fetcher": "TmxBalanceSheetFetcher"
+        },
+        {
+          "declared_names": [
+            "BondPrices",
+            "TmxBondPrices"
+          ],
+          "conditional": true,
+          "fetcher": "TmxBondPricesFetcher"
+        },
+        {
+          "declared_names": [
+            "BondTrades",
+            "TmxBondTrades"
+          ],
+          "conditional": true,
+          "fetcher": "TmxBondTradesFetcher"
+        },
+        {
+          "declared_names": [
+            "CalendarEarnings",
+            "TmxCalendarEarnings"
+          ],
+          "conditional": true,
+          "fetcher": "TmxCalendarEarningsFetcher"
+        },
+        {
+          "declared_names": [
+            "CashFlowStatement",
+            "TmxCashFlowStatement"
+          ],
+          "conditional": true,
+          "fetcher": "TmxCashFlowStatementFetcher"
+        },
+        {
+          "declared_names": [
+            "CompanyFilings",
+            "TmxCompanyFilings"
+          ],
+          "conditional": true,
+          "fetcher": "TmxCompanyFilingsFetcher"
+        },
+        {
+          "declared_names": [
+            "CompanyNews",
+            "TmxCompanyNews"
+          ],
+          "conditional": true,
+          "fetcher": "TmxCompanyNewsFetcher"
+        },
+        {
+          "declared_names": [
+            "CurrencyHistorical",
+            "TmxCurrencyHistorical"
+          ],
+          "conditional": true,
+          "fetcher": "TmxCurrencyHistoricalFetcher"
+        },
+        {
+          "declared_names": [
+            "CoveredCallScreener"
+          ],
+          "conditional": false,
+          "fetcher": "TmxCoveredCallScreenerFetcher"
+        },
+        {
+          "declared_names": [
+            "EquityHistorical",
+            "TmxEquityHistorical"
+          ],
+          "conditional": true,
+          "fetcher": "TmxEquityHistoricalFetcher"
+        },
+        {
+          "declared_names": [
+            "EquityInfo",
+            "TmxEquityInfo"
+          ],
+          "conditional": true,
+          "fetcher": "TmxEquityProfileFetcher"
+        },
+        {
+          "declared_names": [
+            "EquityQuote",
+            "TmxEquityQuote"
+          ],
+          "conditional": true,
+          "fetcher": "TmxEquityQuoteFetcher"
+        },
+        {
+          "declared_names": [
+            "EquityScreener",
+            "TmxEquityScreener"
+          ],
+          "conditional": true,
+          "fetcher": "TmxEquityScreenerFetcher"
+        },
+        {
+          "declared_names": [
+            "EquitySearch",
+            "TmxEquitySearch"
+          ],
+          "conditional": true,
+          "fetcher": "TmxEquitySearchFetcher"
+        },
+        {
+          "declared_names": [
+            "SymbolReference"
+          ],
+          "conditional": false,
+          "fetcher": "TmxSymbolReferenceFetcher"
+        },
+        {
+          "declared_names": [
+            "EquityTrades"
+          ],
+          "conditional": false,
+          "fetcher": "TmxEquityTradesFetcher"
+        },
+        {
+          "declared_names": [
+            "ShortInterest"
+          ],
+          "conditional": false,
+          "fetcher": "TmxShortInterestFetcher"
+        },
+        {
+          "declared_names": [
+            "EtfSearch",
+            "TmxEtfSearch"
+          ],
+          "conditional": true,
+          "fetcher": "TmxEtfSearchFetcher"
+        },
+        {
+          "declared_names": [
+            "FuturesHistorical",
+            "TmxFuturesHistorical"
+          ],
+          "conditional": true,
+          "fetcher": "TmxFuturesHistoricalFetcher"
+        },
+        {
+          "declared_names": [
+            "FuturesInstruments",
+            "TmxFuturesInstruments"
+          ],
+          "conditional": true,
+          "fetcher": "TmxFuturesInstrumentsFetcher"
+        },
+        {
+          "declared_names": [
+            "EtfHoldings",
+            "TmxEtfHoldings"
+          ],
+          "conditional": true,
+          "fetcher": "TmxEtfHoldingsFetcher"
+        },
+        {
+          "declared_names": [
+            "EtfSectors",
+            "TmxEtfSectors"
+          ],
+          "conditional": true,
+          "fetcher": "TmxEtfSectorsFetcher"
+        },
+        {
+          "declared_names": [
+            "EtfCountries",
+            "TmxEtfCountries"
+          ],
+          "conditional": true,
+          "fetcher": "TmxEtfCountriesFetcher"
+        },
+        {
+          "declared_names": [
+            "EtfHistorical",
+            "TmxEtfHistorical"
+          ],
+          "conditional": true,
+          "fetcher": "TmxEquityHistoricalFetcher"
+        },
+        {
+          "declared_names": [
+            "EtfInfo",
+            "TmxEtfInfo"
+          ],
+          "conditional": true,
+          "fetcher": "TmxEtfInfoFetcher"
+        },
+        {
+          "declared_names": [
+            "EquityGainers",
+            "TmxEquityGainers"
+          ],
+          "conditional": true,
+          "fetcher": "TmxGainersFetcher"
+        },
+        {
+          "declared_names": [
+            "HistoricalDividends",
+            "TmxHistoricalDividends"
+          ],
+          "conditional": true,
+          "fetcher": "TmxHistoricalDividendsFetcher"
+        },
+        {
+          "declared_names": [
+            "HistoricalSplits",
+            "TmxHistoricalSplits"
+          ],
+          "conditional": true,
+          "fetcher": "TmxHistoricalSplitsFetcher"
+        },
+        {
+          "declared_names": [
+            "IncomeStatement",
+            "TmxIncomeStatement"
+          ],
+          "conditional": true,
+          "fetcher": "TmxIncomeStatementFetcher"
+        },
+        {
+          "declared_names": [
+            "IndexConstituents",
+            "TmxIndexConstituents"
+          ],
+          "conditional": true,
+          "fetcher": "TmxIndexConstituentsFetcher"
+        },
+        {
+          "declared_names": [
+            "TmxIndexDocuments"
+          ],
+          "conditional": false,
+          "fetcher": "TmxIndexDocumentsFetcher"
+        },
+        {
+          "declared_names": [
+            "IndexHistorical",
+            "TmxIndexHistorical"
+          ],
+          "conditional": true,
+          "fetcher": "TmxIndexHistoricalFetcher"
+        },
+        {
+          "declared_names": [
+            "IndexInfo",
+            "TmxIndexInfo"
+          ],
+          "conditional": true,
+          "fetcher": "TmxIndexInfoFetcher"
+        },
+        {
+          "declared_names": [
+            "IndexSectors",
+            "TmxIndexSectors"
+          ],
+          "conditional": true,
+          "fetcher": "TmxIndexSectorsFetcher"
+        },
+        {
+          "declared_names": [
+            "IndexSnapshots",
+            "TmxIndexSnapshots"
+          ],
+          "conditional": true,
+          "fetcher": "TmxIndexSnapshotsFetcher"
+        },
+        {
+          "declared_names": [
+            "InsiderTrading",
+            "TmxInsiderTrading"
+          ],
+          "conditional": true,
+          "fetcher": "TmxInsiderTradingFetcher"
+        },
+        {
+          "declared_names": [
+            "TmxInsiderTransactions"
+          ],
+          "conditional": false,
+          "fetcher": "TmxInsiderTransactionsFetcher"
+        },
+        {
+          "declared_names": [
+            "TmxRankings"
+          ],
+          "conditional": false,
+          "fetcher": "TmxRankingsFetcher"
+        },
+        {
+          "declared_names": [
+            "MarketMovers"
+          ],
+          "conditional": false,
+          "fetcher": "TmxMarketMoversFetcher"
+        },
+        {
+          "declared_names": [
+            "OptionsChains",
+            "TmxOptionsChains"
+          ],
+          "conditional": true,
+          "fetcher": "TmxOptionsChainsFetcher"
+        },
+        {
+          "declared_names": [
+            "PriceTargetConsensus",
+            "TmxPriceTargetConsensus"
+          ],
+          "conditional": true,
+          "fetcher": "TmxPriceTargetConsensusFetcher"
+        },
+        {
+          "declared_names": [
+            "TreasuryPrices",
+            "TmxTreasuryPrices"
+          ],
+          "conditional": true,
+          "fetcher": "TmxTreasuryPricesFetcher"
+        }
+      ],
+      "unresolved_model_expressions": [],
+      "source_path": "openbb_platform/providers/tmx/openbb_tmx/__init__.py",
+      "source_sha256": "40f47baa206c183181e9e02bcb63ec04ee32f4dacdc19627124cbd08ffe64405",
+      "runtime_installed": null,
+      "runtime_verified": false,
+      "rights_status": "unreviewed",
+      "enabled": false
+    }
+  ]
+}
